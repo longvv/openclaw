@@ -148,3 +148,9 @@ changelog/fragments/
 .artifacts/
 test/fixtures/openclaw-vitest-unit-report.json
 analysis/
+
+_bmad/
+_bmad-output/
+.cursor
+.agents
+.trae

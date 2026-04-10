@@ -1,0 +1,10 @@
+app:
+  debug_mode: true
+  
+models:
+  primary: "openai/gpt-4o-mini"
+  fallback: "google/gemini-2.0-flash-exp"
+
+thresholds:
+  live_polling_interval_mins: 5
+  minimum_spend_to_analyze: 1.0
